@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPEhtml>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -7,5 +7,6 @@
 </head>
 <body>
     <h2>testing</h2>
+    <h1>test</h1>
 </body>
 </html>
